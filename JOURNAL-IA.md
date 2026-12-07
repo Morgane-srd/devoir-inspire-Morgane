@@ -1,0 +1,1 @@
+CTRL + C : interromp une commande en cours d'execution.
