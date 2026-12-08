@@ -1,0 +1,19 @@
+body {
+  background-color: #252E60;
+  color: white;
+  font-family: 'Geist', sans-serif;  
+  text-align: center;
+}
+
+.logo {
+  width: 300px;
+  margin: auto;
+}
+
+h1 {
+  color: #229ac2;
+}
+
+h2 {
+  color: #6FC9E8;
+}
